@@ -5,12 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI Agents for Science · AutoResearch | Xinrui Yang</title>
   <link rel="stylesheet" href="assets/style.css">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <meta name="description" content="AutoResearch — a fleet of AI research agents with verified capability transfer: skills move between agents only through independent reproduction within numerical tolerances.">
   <meta property="og:title" content="AI Agents for Science · AutoResearch — Xinrui Yang">
   <meta property="og:description" content="Ten autonomous research agents. Skills transfer only through verified reproduction. Failures become permanent validation rules.">
   <meta property="og:type" content="website">
-</head>
+<style>
+:root{--bg:#faf9f5;--link:#006c65;--text:#122d32;--muted:#52666a;--radius:10px;--shadow:none;--soft-shadow:none}
+body{background:var(--bg)}.top-nav{gap:20px;flex-wrap:wrap}.nav-name{font:700 22px Georgia}.nav-links{row-gap:8px}
+h1,h2{font-family:Georgia,serif}.grad{color:#006c65!important;background:none!important;-webkit-text-fill-color:initial}
+.card{box-shadow:none}.nav-links a.active{color:#006c65}.card.hero{display:block}
+@media(max-width:540px){.container{padding:18px 14px}.card{padding:16px;overflow-wrap:anywhere}.chip{white-space:normal}.principle-grid,.step-grid,.arch-cols,.soft-grid{grid-template-columns:minmax(0,1fr)}.nav-links{gap:10px}.banner img{max-width:100%}.stat{min-width:0}}
+</style></head>
 
 <body>
   <main class="container">
@@ -19,21 +25,18 @@
       <div class="nav-links">
         <a href="research.html">Research</a>
         <a href="agents.html" class="active">AI Agents</a>
+        <a href="index.html#funding">Funding</a>
         <a href="index.html#publications">Publications</a>
         <a href="index.html#experience">Experience</a>
+        <a href="Xinrui-Yang-CV-EN.pdf">CV ↓</a>
       </div>
     </nav>
 
     <section class="card hero">
       <div>
         <div class="kicker">AI Agents for Science · AutoResearch</div>
-        <h1 style="margin:0 0 10px">A Fleet of AI Agents That Do Science, <span class="grad">Verifiably</span></h1>
-        <p class="page-lede">
-          Language models can generate scientific-looking results at negligible cost; science needs results that
-          survive verification. So I stopped treating AI as a writing assistant and built a research organization
-          of autonomous agents — one in which capability is <strong>earned through independent reproduction,
-          not asserted</strong>.
-        </p>
+        <h1 style="margin:0 0 10px">Independent checks for computational chemistry</h1>
+        <p class="page-lede">I use a team of AI agents to run calculations, review results and document failed tests. Before a procedure moves to a second agent, that agent must reproduce a reference result within a defined tolerance.</p>
         <div class="chip-row">
           <span class="chip">Multi-Agent Research Fleet</span>
           <span class="chip">Verified Capability Transfer</span>
@@ -58,7 +61,7 @@
     </section>
 
     <section class="card">
-      <h2>The Problem: Generation Is Cheap, Verification Is Not</h2>
+      <h2>Checking a computational result</h2>
       <p class="about-line">
         AI-for-Science today is bottlenecked not by intelligence but by trust. A single agent can draft a
         manuscript, fit a curve, or run a pipeline — but no principal investigator can re-check every number it
@@ -138,7 +141,7 @@
         The published parts of the science itself live on the
         <a href="research.html">research page</a>.
       </p>
-      <div class="principle-grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
+      <div class="principle-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
 
         <div class="domain-card" style="--dom:#0a84ff;--dom-t:rgba(10,132,255,.10)">
           <h3><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 C5 7, 8 7, 11 12 S 17 17, 20 12 M20 12 L17.5 9.5 M20 12 L17.5 14.5"/></svg>Molecular Dynamics &amp; Enhanced Sampling</h3>
@@ -214,7 +217,7 @@
     </section>
 
     <section class="card">
-      <h2>Shipped Artifacts: Evidence a Skeptic Can Poke</h2>
+      <h2>Software and reproducibility tests</h2>
       <p class="about-line">
         Anyone can claim agents do science. These are three things the fleet actually produced —
         each one checkable, none of them a demo.
