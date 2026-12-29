@@ -60,7 +60,8 @@ nav{min-height:69px;gap:48px}
 .bio{grid-area:bio;line-height:1.7;margin-top:20px;font-size:17px}
 .bio:lang(zh-CN){line-height:1.95;font-size:16.5px}
 .bio p+p{margin-top:11px}
-.bio .more{margin-top:13px;width:max-content}
+.bio a{font-weight:600}
+.bio:lang(zh-CN) p{max-width:36em}
 aside{grid-area:contact}
 .contact{padding-top:17px;display:flex;flex-direction:column;gap:0;font-size:14.5px}
 .contact a{display:flex;gap:11px;align-items:center;padding:5px 0;color:#294b69}
@@ -72,7 +73,7 @@ aside{grid-area:contact}
 .section{gap:10px;justify-content:space-between;padding:0 0 12px;border-bottom:1px solid #b6c4d0;margin-bottom:5px}
 .more{gap:6px;font-size:14px;color:var(--link);font-weight:500}
 .more svg{width:16px}
-.selected,.topic{display:grid;grid-template-columns:minmax(0,1fr) 176px;align-items:center;gap:26px;padding:22px 0}
+.selected{display:grid;grid-template-columns:minmax(0,1fr) 176px;align-items:center;gap:26px;padding:22px 0}
 .selected+.selected{border-top:1px solid var(--light)}
 .selected:last-of-type{padding-bottom:0}
 .selected h3 a,.paper h3 a{color:#163e65}
@@ -109,11 +110,23 @@ footer svg{width:15px}
 .inner h1:lang(zh-CN){font-size:32px}
 .intro{margin:15px 0 32px;max-width:790px;color:#405469;font-size:17px;line-height:1.8}
 .intro a{white-space:nowrap}
-.topic{grid-template-columns:minmax(0,1fr) 256px;border-top:1px solid var(--line);gap:37px;padding-block:32px}
-.topic:last-of-type{display:block}
-.topic p,#workflows p{margin-top:13px;line-height:1.8}
-.topic p:last-child{font-size:14px}
-.topic .figure img{max-height:250px}
+#workflows p{margin-top:13px;line-height:1.8}
+.area-links{display:none}
+.areas,.systems{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5.5%;margin-top:30px}
+.area{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:23px;border-top:2px solid #416789;padding-top:19px}
+.area h2{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#173e60}
+.area h2 svg{color:#366c91;width:clamp(45px,5vw,62px)}
+.areas p,.systems p{line-height:1.75;margin-top:8px;text-wrap:pretty}
+.areas h3:lang(zh-CN),.systems h3:lang(zh-CN){font-size:18px}
+.areas h3+p,.systems p{font-size:15px;color:#405267}
+.area-refs,.area-links{font-size:14px;flex-wrap:wrap;gap:4px 18px}
+.area-refs{display:flex;border-top:1px solid var(--light);padding-top:13px}
+.examples{margin-top:54px}
+.systems{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:4%;margin-top:22px}
+.systems article{display:flex;flex-direction:column}
+.systems .figure{height:145px;margin-bottom:19px}
+.systems .figure img{max-height:145px}
+.systems .area-refs{border:none;gap:3px 12px;font-size:13.5px;margin-top:auto}
 .controls{justify-content:space-between;gap:16px;flex-wrap:wrap;margin:28px 0 0;border-bottom:1px solid #bdcad8}
 .filters{gap:28px}
 .filters button{border-bottom:2px solid transparent;padding:14px 0;margin-bottom:-1px;font-size:15px;font-weight:500}
@@ -149,7 +162,8 @@ details li{margin-bottom:8px}
  .selected{grid-template-columns:minmax(0,1fr) 135px;gap:15px}
  .fund{grid-template-columns:46px 1fr 102px 85px;gap:10px}
  .row:not(.fund){grid-template-columns:132px 1fr}
- .topic{grid-template-columns:1fr 210px}
+ .areas{column-gap:4%}
+ .area h2:lang(en){font-size:24px}
 }
 @media(max-width:760px){
  nav{gap:18px;min-height:61px}
@@ -175,8 +189,14 @@ details li{margin-bottom:8px}
  .inner{margin-top:32px}
  .inner h1,.inner h1:lang(zh-CN){font-size:30px}
  .intro{font-size:16px}
- .topic{display:block;padding-block:23px}
- .topic .figure{width:min(300px,95%);margin:18px auto 0}
+ .area-links{display:flex;margin-top:14px}
+ .areas,.systems{display:block;margin-top:22px}
+ .area{grid-template-rows:auto;row-gap:19px;padding-top:13px}
+ .area+.area,.examples{margin-top:36px}
+ .area h2:lang(en){font-size:24px}
+ .area h2:lang(zh-CN){font-size:21px}
+ .systems .figure{width:min(300px,90%);margin:0 auto 16px;height:auto}
+ .systems article+article{margin-top:24px;padding-top:24px;border-top:1px solid var(--line)}
  .year{display:block}.year h2{font-size:22px;margin:17px 0 0}
  .filters{gap:18px}
  .controls{flex-direction:column-reverse;align-items:stretch;gap:0}
