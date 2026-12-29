@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>科研软件 | 杨欣瑞</title>
+<meta name="description" content="杨欣瑞，北京师范大学化学学院博士后。研究方向为轻核量子隧穿、氢键动力学与增强采样。">
+<link rel="canonical" href="https://yangxinrui811.github.io/agents-zh.html">
+<link rel="alternate" hreflang="en" href="https://yangxinrui811.github.io/agents.html">
+<link rel="alternate" hreflang="zh-CN" href="https://yangxinrui811.github.io/agents-zh.html">
+<meta property="og:title" content="科研软件 | 杨欣瑞">
+<meta property="og:description" content="杨欣瑞，北京师范大学化学学院博士后。研究方向为轻核量子隧穿、氢键动力学与增强采样。">
+<meta property="og:image" content="https://yangxinrui811.github.io/assets/portrait.webp">
+<link rel="icon" href="assets/molecule.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/academic.css">
+<script defer src="assets/academic.js"></script>
+</head>
+<body class="agents"><a class="skip" href="#main">跳至正文</a>
+<header>
+<nav class="wrap" aria-label="主导航">
+<a class="emblem" href="zh.html" aria-label="杨欣瑞"><img alt="" width="48" height="36" src="assets/molecule.svg"></a>
+<div class="menu"><a href="zh.html">首页</a><a href="research-zh.html">研究方向</a><a href="publications-zh.html">学术论文</a><a href="agents-zh.html" aria-current="page">科研软件</a><a href="zh.html#experience"><span class="wide">个人履历</span><span class="short">履历</span></a></div>
+<a class="lang" hreflang="en" href="agents.html"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>English</a>
+</nav></header>
+<main id="main" class="wrap inner">
+<h1>科研软件</h1>
+<p class="intro">我开发的程序主要用于计算反应速率与重构自由能曲线。各项目的代码和使用说明见相应的 GitHub 仓库。 <a href="https://github.com/yangxinrui811">GitHub</a></p>
+<article class="tool"><div>
+<h2><a href="https://github.com/yangxinrui811/AutoTunnel-skill">AutoTunnel</a></h2>
+<p>过渡态搜索、势垒分析与隧穿校正速率计算。 程序沿反应路径提取势垒宽度和不对称度，并计算不同温度下的反应速率。</p></div><div><a href="https://github.com/yangxinrui811/AutoTunnel-skill">代码仓库</a><a href="papers/2026-autotunnel-agent.pdf">预印本</a></div>
+</article>
+<article class="tool"><div>
+<h2><a href="https://github.com/yangxinrui811/ml-kinetic-isotope">ml-kinetic-isotope</a></h2>
+<p>动力学同位素效应与隧穿校正因子的关联分析。 相关预印本讨论了为何较大的同位素效应可以与较弱的隧穿贡献并存。</p></div><div><a href="https://github.com/yangxinrui811/ml-kinetic-isotope">代码仓库</a><a href="https://arxiv.org/abs/2605.30165">预印本</a></div>
+</article>
+<article class="tool"><div>
+<h2><a href="https://github.com/yangxinrui811/interfacial-pmf-skill">Interfacial PMF</a></h2>
+<p>液体界面伞形采样与平均力势计算。 为 GROMACS 分子模拟准备伞形采样窗口，并检查用于重构平均力势的采样数据。</p></div><div><a href="https://github.com/yangxinrui811/interfacial-pmf-skill">代码仓库</a><a href="papers/2026-autopmf-agent.pdf">预印本</a></div>
+</article>
+<article class="tool"><div>
+<h2><a href="https://github.com/yangxinrui811/paper-obsidian-review">Paper Obsidian Review</a></h2>
+<p>在 Obsidian 中整理双语文献笔记和引文关系。 </p></div><div><a href="https://github.com/yangxinrui811/paper-obsidian-review">代码仓库</a></div>
+</article>
+<section id="workflows">
+<div class="section">
+<h2>智能体与计算复现</h2></div>
+<p>我将执行与复核分开。一个智能体保存输入文件、脚本与参考结果，另一个智能体在不同的机器上独立复算，再按预先规定的数值容差判断结果是否一致。</p>
+<p>例如，CV Check 用来检查集体变量是否遗漏了缓慢的分子运动。我同时保留通过和未通过检验的算例，用于复核后续的程序修改。</p><a href="papers/2026-fleet-science.pdf">Fleet Science · 预印本 (PDF)</a><details><summary>计算实例与工作记录（英文）</summary>
+<div lang="en">
+<h3>Molecular Dynamics &amp; Enhanced Sampling</h3><ul>
+<li><b>Nanoscale-confinement campaign, 90 trajectories.</b> An agent executed the full analysis of a 90-run campaign across a systematic parameter grid — unified time-window alignment, region masking, stratified block statistics — distilled into a five-panel main figure. Two internal audits (26/26 and 51/51 checks) passed before the result was sealed as the fleet's first replay package.</li>
+            <li><b>Enhanced sampling on public benchmarks.</b> Multi-arm well-tempered metadynamics with convergence races on standard test systems (alanine peptides, chignolin), umbrella-window free energies, and sampling loops redirected by convergence diagnostics — jobs submitted and monitored on the university cluster under strict queue discipline.</li>
+            <li><b>Trajectory forensics.</b> Published simulation trajectories acquired and re-analyzed locally, auditing published conclusions against their own raw data.</li></ul>
+<h3>Quantum Chemistry &amp; Reaction Kinetics</h3><ul>
+<li><b>End-to-end kinetics automation (<strong>AutoTunnel</strong>).</b> Transition-state search → barrier geometry → tunneling correction → temperature-dependent rate constants, chained across reaction families without per-reaction human touch.</li>
+            <li><b>Parameter-swept barrier campaigns.</b> At each value of an external control parameter the complete stationary-point network is re-optimized and re-characterized; batches run unattended, with a self-checking watchdog on a 90-minute cadence that reports completion and triages failures.</li>
+            <li><b>ML potentials with an anti-bootstrap fence.</b> Ab-initio MD → training → path-integral exploration → outlier screening → first-principles re-labeling. Model predictions are never fed back as training labels — the classic self-training trap is fenced off by explicit rule.</li>
+            <li><b>ML prediction of kinetic isotope effects</b>, from fitting through uncertainty reporting.</li></ul>
+<h3>Methodology &amp; Theory</h3><ul>
+<li><b>An 11-iteration theory program</b> on whether enhanced-sampling coordinates miss slow modes — mathematical foundations, sampling protocols, and a regression-tested diagnostics package (CV&nbsp;Check, 18/18) grown from the same line of work.</li>
+            <li><b>Negative results are archived, not buried.</b> A four-arm benchmark campaign was closed by the principal investigator's verdict after adjudication against ground truth; a six-arm study that disproved the fleet's own efficiency hypothesis lives on as curated documentation. The fleet remembers its failures on purpose.</li></ul>
+<h3>Machine Learning × Sampling</h3><ul>
+<li><b>Learned slow coordinates, audited.</b> Machine-learned dictionaries of slow modes propose new collective variables; formal audits decide whether they are admitted. The ML proposes, the audit disposes.</li>
+            <li><b>Diagnostics in the training objective.</b> Convergence and coverage diagnostics made differentiable and embedded directly in the objective of learned collective variables.</li>
+            <li><b>Closed-loop adaptive sampling.</b> The audit — not a fixed schedule — chooses where the next simulation window opens.</li></ul>
+<h3>Research Operations</h3><ul>
+<li><b>Literature intelligence at scale.</b> A curated base of 254 abstracts and 197 full texts; 13 rounds of quantitative deep reading that extracts barriers, tunneling factors, and rate constants from full texts rather than abstracts.</li>
+            <li><b>Manuscript engineering.</b> A physics manuscript taken through eight structured revision rounds — 11 → 9 pages, 60 references restyled to a single rigorous journal format, four figures normalized, and three silent layout defects caught and fixed.</li>
+            <li><b>Proposal and document production.</b> Complete drafting cycles for three funding proposals with programmatic document engineering; bilingual CV pipelines; research poster production.</li></ul></div></details>
+</section>
+</main>
+<footer>
+<div class="wrap"><span>© 2026 杨欣瑞</span><span>北京师范大学</span><a href="#main">回到顶部<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></a></div></footer>
+</body>
+</html>
